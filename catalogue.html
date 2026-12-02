@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the Bayt El Kitab curated inventory in Alexandria.">
+  <title>Catalogue | Bayt El Kitab</title>
+  <link rel="stylesheet" href="css/style.css"><script defer src="js/data.js"></script><script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ب</span><span>Bayt El Kitab<small>Alexandria · Egypt</small></span></a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="catalogue.html" aria-current="page">Catalogue</a><a href="order.html">Order Form <span class="cart-pill">(<span class="cart-count">0</span>)</span></a></nav></div></header>
+  <main><section class="container"><div class="page-heading"><p class="eyebrow">Explore our shelves</p><h1>The Bayt El Kitab Catalogue</h1><p>Discover our curated inventory of books. Use the search bar below to find specific titles or your favorite authors.</p></div>
+    <div class="toolbar"><div style="flex:1"><label for="book-search">Search Inventory:</label><input class="field" id="book-search" type="search" placeholder="e.g., Naguib Mahfouz, The Cairo Trilogy..." autocomplete="off"></div><div><label for="category-filter">Category</label><select class="field" id="category-filter"><option value="all">All categories</option><option value="Fiction">Fiction</option><option value="History">History</option><option value="Poetry">Poetry</option><option value="Science">Science</option></select></div><button class="button" type="button" onclick="document.getElementById('book-search').dispatchEvent(new Event('input'))">Search</button></div>
+    <p class="result-count" id="result-count" aria-live="polite">40 books found</p><p class="muted" aria-hidden="true">Cover · Title · Author · Category · Price (EGP) · Action</p><section class="book-grid" id="book-grid" aria-label="Book catalogue"></section>
+  </section></main>
+  <footer class="site-footer"><div class="container footer-wrap"><div><strong>Bayt El Kitab · بيت الكتاب</strong><p>An independent bookshop in Alexandria, Egypt.</p></div><p>Thoughtfully chosen books. A love of reading.</p></div></footer>
+</body>
+</html>
